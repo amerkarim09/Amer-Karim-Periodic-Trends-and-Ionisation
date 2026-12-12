@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-periodic-trends-and-ionisation",
+  "version": "1.0.0",
+  "description": "Periodic trends in Arabic: successive ionisation energies and the jump that gives the group, the relative atomic mass from isotopes, and the effective nuclear charge",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["chemistry", "periodic table", "ionisation energy", "isotopes", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
